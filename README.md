@@ -1,14 +1,18 @@
 # Skills
 
-AI 驱动开发工作流 Skill 集合，提供半自动化工作流程，覆盖 SDD 文档梳理和 AI 驱动需求开发。
+> AI 驱动开发工作流 Skill 集合，提供半自动化工作流程，覆盖代码文档梳理与 AI 驱动需求开发。
+
+---
 
 ## Skill 索引
 
-| Skill | 版本 | 说明 |
-|-------|------|------|
-| [sdd-documentation-workflow](./sdd-documentation-workflow/) | 1.0.30 | SDD 文档半自动化梳理工作流程：人工梳理业务流程 → AI 代码探索 → 文档生成 → 证据与主张验证 → 人工纠偏 → 文档提纯 |
-| [general-ai-development-workflow](./general-ai-development-workflow/) | 1.0.0 | 基于 SDD 文档的 AI 开发需求驱动工作流程（通用版）：PRD 获取 → 需求分析 → 技术方案 → 人工校验 → 执行开发 → 结果验证 |
-| [autodoc-workflow](./autodoc-workflow/) | — | 自动化文档生成工作流程 |
+| Skill | 版本 | 工具支持 | 说明 |
+|-------|------|---------|------|
+| [sdd-documentation-workflow](./sdd-documentation-workflow/) | `1.0.30` | Cursor | SDD 文档半自动化梳理：业务流程 → 代码探索 → 文档生成 → 证据验证 → 人工纠偏 → 文档提纯 |
+| [general-ai-development-workflow](./general-ai-development-workflow/) | `1.0.0` | Cursor | 基于 SDD 文档的 AI 需求开发工作流（通用版）：PRD → 需求分析 → 技术方案 → 人工校验 → 执行开发 → 结果验证 |
+| [autodoc-workflow](./autodoc-workflow/) | `1.1.0` | Cursor / Claude Code | 通用代码文档生成工作流：知识库生成 → 信息收集 → 代码探索 → 文档生成 → 证据验证 → 纠偏 → 提纯 |
+
+---
 
 ## 目录结构
 
@@ -18,7 +22,7 @@ skills/
 ├── CHANGELOG.md                           # 变更日志
 ├── CONTRIBUTING.md                        # 迭代与贡献规范
 ├── .gitignore
-├── general-ai-development-workflow/       # Skill：AI 开发需求驱动工作流程（通用版）
+├── general-ai-development-workflow/       # Skill：AI 需求开发工作流（通用版）
 │   ├── skill.yaml
 │   ├── SKILL.md
 │   ├── prompts/
@@ -32,42 +36,58 @@ skills/
 │   ├── prompts/
 │   ├── evidence-engine/
 │   └── templates/
-└── autodoc-workflow/                      # Skill：自动化文档生成
+└── autodoc-workflow/                      # Skill：通用代码文档生成
     ├── skill.yaml
     ├── SKILL.md
+    ├── CLAUDE.md
     ├── README.md
     ├── prompts/
     ├── evidence-engine/
     └── templates/
 ```
 
+---
+
 ## 安装与使用
 
-### 安装为个人 Skill（推荐）
+### 方式一：安装为个人 Skill（推荐）
 
 ```bash
-# 将整个目录复制到 Cursor 个人 skills 目录
-cp -r ai-development-workflow ~/.cursor/skills/
+# Cursor — 复制到个人 skills 目录
 cp -r sdd-documentation-workflow ~/.cursor/skills/
+cp -r general-ai-development-workflow ~/.cursor/skills/
+cp -r autodoc-workflow ~/.cursor/skills/
+
+# Claude Code — 复制 CLAUDE.md 到项目根目录（仅 autodoc-workflow 支持）
+cp autodoc-workflow/CLAUDE.md /path/to/your/project/
 ```
 
-> **重要**：安装后必须重启 Cursor，确保 skill 被正确加载。
+> **重要**：Cursor 安装后必须重启，确保 skill 被正确加载。
 
-### 项目内使用
+### 方式二：项目内使用
 
-将本仓库克隆到项目的 `tools/` 或 `.cursor/skills/` 目录下即可。
+```bash
+git clone https://github.com/liangliang1259/skills.git tools/skills
+# 或
+git submodule add https://github.com/liangliang1259/skills.git .cursor/skills
+```
 
-## 触发方式
+---
 
-在 Cursor 中使用以下触发词：
+## 快速触发
 
-- **SDD 文档梳理**：`执行SDD文档梳理工作流程` / `梳理业务SDD文档` / `SDD文档梳理`
-- **AI 开发需求**：`执行AI开发需求工作流程` / `基于SDD文档开发需求` / `AI开发需求`
-- **可选工具**：`业务术语梳理` / `提交反馈` / `上报SDD缺口清单` / `执行AI自动CR` 等
+在 AI 对话中说出以下关键词即可启动对应工作流：
 
-详细触发词和使用说明请参阅各 skill 的 `SKILL.md`。
+| 工作流 | 触发词 |
+|--------|--------|
+| **SDD 文档梳理** | `执行SDD文档梳理工作流程` · `梳理业务SDD文档` · `SDD文档梳理` |
+| **AI 需求开发** | `执行AI开发需求工作流程` · `基于SDD文档开发需求` · `AI开发需求` |
+| **代码文档生成** | `执行代码文档梳理` · `生成技术文档` · `创建SDD文档` |
+
+详细触发词与使用说明见各 skill 的 `README.md` 和 `SKILL.md`。
+
+---
 
 ## 迭代规范
 
 请参阅 [CONTRIBUTING.md](./CONTRIBUTING.md)。
-

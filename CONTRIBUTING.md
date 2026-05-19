@@ -22,18 +22,25 @@ updated_at: YYYY-MM-DD      # 最后更新日期
 description: 一句话描述      # 简要说明
 ```
 
+---
+
 ## 版本号规则
 
 采用 [语义化版本 2.0.0](https://semver.org/lang/zh-CN/)：
 
-- **MAJOR（主版本号）**：不兼容的流程/接口变更（如阶段合并、删除、重命名）
-- **MINOR（次版本号）**：向后兼容的功能新增（如新增可选工具、新增提纯选项）
-- **PATCH（修订号）**：向后兼容的问题修复（如提示词措辞修正、脚本 bug 修复）
+| 类型 | 何时递增 |
+|------|---------|
+| **MAJOR** | 不兼容的流程/接口变更（如阶段合并、删除、重命名） |
+| **MINOR** | 向后兼容的功能新增（如新增可选工具、新增提纯选项） |
+| **PATCH** | 向后兼容的问题修复（如提示词措辞修正、脚本 bug 修复） |
 
 每次发版需同步更新：
+
 1. `skill.yaml` 中的 `version` 和 `updated_at`
 2. `CHANGELOG.md` 中新增对应版本条目
 3. 根级 `README.md` 索引表中的版本号
+
+---
 
 ## Git 提交规范
 
@@ -45,33 +52,34 @@ description: 一句话描述      # 简要说明
 
 ### type
 
-| type     | 说明                           |
-|----------|-------------------------------|
-| feat     | 新功能、新阶段、新工具          |
-| fix      | 修复提示词、脚本、模板问题      |
-| docs     | 仅文档变更                     |
-| refactor | 重构提示词结构，不改变行为      |
-| chore    | 构建、CI、项目配置等杂项        |
-| test     | 新增或修改验证脚本              |
+| type | 说明 |
+|------|------|
+| `feat` | 新功能、新阶段、新工具 |
+| `fix` | 修复提示词、脚本、模板问题 |
+| `docs` | 仅文档变更 |
+| `refactor` | 重构提示词结构，不改变行为 |
+| `chore` | 构建、CI、项目配置等杂项 |
+| `test` | 新增或修改验证脚本 |
 
 ### scope
 
-使用 skill 缩写：
-
-| scope   | 对应 Skill                     |
-|---------|-------------------------------|
-| sdd     | sdd-documentation-workflow     |
-| ai-dev  | ai-development-workflow        |
-| root    | 根级项目文件                    |
+| scope | 对应 Skill |
+|-------|-----------|
+| `sdd` | sdd-documentation-workflow |
+| `general` | general-ai-development-workflow |
+| `autodoc` | autodoc-workflow |
+| `root` | 根级项目文件 |
 
 ### 示例
 
 ```bash
 git commit -m "feat(sdd): 新增阶段六文档提纯的三个提纯选项"
-git commit -m "fix(ai-dev): 修复阶段五回跳阶段四时状态未重置的问题"
+git commit -m "fix(general): 修复阶段五回跳阶段四时状态未重置的问题"
 git commit -m "docs(root): 更新 README skill 索引表版本号"
 git commit -m "chore(root): 添加 .gitignore"
 ```
+
+---
 
 ## 新增 Skill 流程
 
@@ -79,7 +87,10 @@ git commit -m "chore(root): 添加 .gitignore"
 2. 按目录结构约定创建必要文件
 3. 在根级 `README.md` 索引表中添加新 skill
 4. 在 `CHANGELOG.md` 中记录
-5. 提交并推送
+5. 在 `CONTRIBUTING.md` scope 表中添加缩写
+6. 提交并推送
+
+---
 
 ## 迭代检查清单
 
@@ -90,4 +101,3 @@ git commit -m "chore(root): 添加 .gitignore"
 - [ ] 根级 `README.md` 索引表版本号一致
 - [ ] 提示词中的阶段编号、文件路径引用正确
 - [ ] 提交信息符合 Conventional Commits 格式
-
