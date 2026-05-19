@@ -1,0 +1,5 @@
+target=claude_code
+skill=sdd-documentation-workflow
+version=1.0.30
+track=master
+source=managed

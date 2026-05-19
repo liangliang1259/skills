@@ -1,0 +1,6 @@
+name: autodoc-workflow
+version: 1.1.0
+author: leon
+updated_at: 2026-04-03
+description: 通用的半自动化代码文档梳理工作流，支持可选的前置知识库生成阶段 + 六阶段 SDD 生成，支持 Cursor 与 Claude Code 双 IDE。
+

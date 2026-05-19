@@ -1,0 +1,21 @@
+frameworks: []
+# 请按以下格式填写贵公司的内部框架说明：
+#
+# frameworks:
+#   - name: "公司内部RPC框架"
+#     file: "company-frameworks/xxx-rpc-guide.md"
+#     trigger_keywords: ["@XxxService", "@XxxReference", "XxxClient"]
+#
+#   - name: "公司内部KV存储"
+#     file: "company-frameworks/xxx-kv-guide.md"
+#     trigger_keywords: ["XxxKvClient", "kvGet", "kvSet"]
+#
+#   - name: "公司内部配置平台"
+#     file: "company-frameworks/xxx-config-guide.md"
+#     trigger_keywords: ["XxxConfig", "@XxxValue", "configGet"]
+#
+# trigger_keywords 说明：
+#   - AI 在阶段三/阶段五分析技术方案或编写代码时，若代码/需求中出现任一关键词，则优先读取对应文档
+#   - 支持类名、注解名、方法名前缀等
+#   - 公司文档优先级高于通用框架文档
+

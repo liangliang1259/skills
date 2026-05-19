@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# JetBrains IDE
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Evidence engine temp files
+evidence-engine/tmp/
+
+# Editor swap files
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.venv/
+
