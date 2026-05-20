@@ -1,6 +1,6 @@
 # 贡献与迭代规范
 
-## Skill 目录结构约定
+## 📁 Skill 目录结构约定
 
 每个 skill 必须包含以下文件：
 
@@ -24,7 +24,7 @@ description: 一句话描述      # 简要说明
 
 ---
 
-## 版本号规则
+## 🔢 版本号规则
 
 采用 [语义化版本 2.0.0](https://semver.org/lang/zh-CN/)：
 
@@ -42,7 +42,7 @@ description: 一句话描述      # 简要说明
 
 ---
 
-## Git 提交规范
+## 🔧 Git 提交规范
 
 采用 [Conventional Commits](https://www.conventionalcommits.org/) 格式：
 
@@ -81,7 +81,7 @@ git commit -m "chore(root): 添加 .gitignore"
 
 ---
 
-## 新增 Skill 流程
+## ➕ 新增 Skill 流程
 
 1. 在根目录下创建新的 skill 目录（kebab-case 命名）
 2. 按目录结构约定创建必要文件
@@ -92,7 +92,7 @@ git commit -m "chore(root): 添加 .gitignore"
 
 ---
 
-## 迭代检查清单
+## ✅ 迭代检查清单
 
 每次提交前确认：
 

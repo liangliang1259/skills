@@ -1,20 +1,24 @@
 # Skills
 
+[![Cursor Skill](https://img.shields.io/badge/Cursor-Skill-blue?logo=cursor&logoColor=white)](https://cursor.sh)
+[![Claude Code](https://img.shields.io/badge/Claude_Code-Skill-orange?logo=anthropic&logoColor=white)](https://claude.ai/code)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?logo=opensourceinitiative&logoColor=white)](./LICENSE)
+
 > AI 驱动开发工作流 Skill 集合，提供半自动化工作流程，覆盖代码文档梳理与 AI 驱动需求开发。
 
 ---
 
-## Skill 索引
+## 🗂 Skill 索引
 
 | Skill | 版本 | 工具支持 | 说明 |
 |-------|------|---------|------|
-| [sdd-documentation-workflow](./sdd-documentation-workflow/) | `1.0.30` | Cursor | SDD 文档半自动化梳理：业务流程 → 代码探索 → 文档生成 → 证据验证 → 人工纠偏 → 文档提纯 |
-| [general-ai-development-workflow](./general-ai-development-workflow/) | `1.0.0` | Cursor | 基于 SDD 文档的 AI 需求开发工作流（通用版）：PRD → 需求分析 → 技术方案 → 人工校验 → 执行开发 → 结果验证 |
-| [autodoc-workflow](./autodoc-workflow/) | `1.1.0` | Cursor / Claude Code | 通用代码文档生成工作流：知识库生成 → 信息收集 → 代码探索 → 文档生成 → 证据验证 → 纠偏 → 提纯 |
+| 📄 [sdd-documentation-workflow](./sdd-documentation-workflow/) | `1.0.30` | Cursor | SDD 文档半自动化梳理：业务流程 → 代码探索 → 文档生成 → 证据验证 → 人工纠偏 → 文档提纯 |
+| 🚀 [general-ai-development-workflow](./general-ai-development-workflow/) | `1.0.0` | Cursor | 基于 SDD 文档的 AI 需求开发工作流（通用版）：PRD → 需求分析 → 技术方案 → 人工校验 → 执行开发 → 结果验证 |
+| ⚡ [autodoc-workflow](./autodoc-workflow/) | `1.1.0` | Cursor / Claude Code | 通用代码文档生成工作流：知识库生成 → 信息收集 → 代码探索 → 文档生成 → 证据验证 → 纠偏 → 提纯 |
 
 ---
 
-## 目录结构
+## 📁 目录结构
 
 ```
 skills/
@@ -48,7 +52,7 @@ skills/
 
 ---
 
-## 安装与使用
+## ⚙️ 安装与使用
 
 ### 方式一：安装为个人 Skill（推荐）
 
@@ -62,7 +66,8 @@ cp -r autodoc-workflow ~/.cursor/skills/
 cp autodoc-workflow/CLAUDE.md /path/to/your/project/
 ```
 
-> **重要**：Cursor 安装后必须重启，确保 skill 被正确加载。
+> [!NOTE]
+> **重启提示**：Cursor 安装后必须完全重启，确保 skill 被正确加载。
 
 ### 方式二：项目内使用
 
@@ -74,20 +79,20 @@ git submodule add https://github.com/liangliang1259/skills.git .cursor/skills
 
 ---
 
-## 快速触发
+## 🎯 快速触发
 
 在 AI 对话中说出以下关键词即可启动对应工作流：
 
 | 工作流 | 触发词 |
 |--------|--------|
-| **SDD 文档梳理** | `执行SDD文档梳理工作流程` · `梳理业务SDD文档` · `SDD文档梳理` |
-| **AI 需求开发** | `执行AI开发需求工作流程` · `基于SDD文档开发需求` · `AI开发需求` |
-| **代码文档生成** | `执行代码文档梳理` · `生成技术文档` · `创建SDD文档` |
+| 📄 **SDD 文档梳理** | `执行SDD文档梳理工作流程` · `梳理业务SDD文档` · `SDD文档梳理` |
+| 🚀 **AI 需求开发** | `执行AI开发需求工作流程` · `基于SDD文档开发需求` · `AI开发需求` |
+| ⚡ **代码文档生成** | `执行代码文档梳理` · `生成技术文档` · `创建SDD文档` |
 
 详细触发词与使用说明见各 skill 的 `README.md` 和 `SKILL.md`。
 
 ---
 
-## 迭代规范
+## 📖 迭代规范
 
 请参阅 [CONTRIBUTING.md](./CONTRIBUTING.md)。
