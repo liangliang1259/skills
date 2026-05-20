@@ -2,7 +2,7 @@
 
 [![Cursor Skill](https://img.shields.io/badge/Cursor-Skill-blue?logo=cursor&logoColor=white)](https://cursor.sh)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-Skill-orange?logo=anthropic&logoColor=white)](https://claude.ai/code)
-[![Version](https://img.shields.io/badge/version-1.1.0-brightgreen)](./skill.yaml)
+[![Version](https://img.shields.io/badge/version-1.1.1-brightgreen)](./skill.yaml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?logo=opensourceinitiative&logoColor=white)](./LICENSE)
 
 半自动化代码文档梳理工作流，采用**人工驱动 + AI 辅助**模式，从现有代码库快速生成高质量、有证据支撑的技术文档（SDD）。

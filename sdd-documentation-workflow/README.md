@@ -1,7 +1,7 @@
 # SDD 文档半自动化梳理工具包
 
 [![Cursor Skill](https://img.shields.io/badge/Cursor-Skill-blue?logo=cursor&logoColor=white)](https://cursor.sh)
-[![Version](https://img.shields.io/badge/version-1.0.30-brightgreen)](./skill.yaml)
+[![Version](https://img.shields.io/badge/version-1.0.31-brightgreen)](./skill.yaml)
 [![Workflow](https://img.shields.io/badge/workflow-6--stage-orange)](./prompts/)
 
 半自动化代码文档梳理工作流，采用**人工驱动 + AI 辅助**模式，帮助团队从现有代码库快速生成高质量、有证据支撑的 SDD 技术文档。

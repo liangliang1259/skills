@@ -12,9 +12,9 @@
 
 | Skill | 版本 | 工具支持 | 说明 |
 |-------|------|---------|------|
-| 📄 [sdd-documentation-workflow](./sdd-documentation-workflow/) | `1.0.30` | Cursor | SDD 文档半自动化梳理：业务流程 → 代码探索 → 文档生成 → 证据验证 → 人工纠偏 → 文档提纯 |
-| 🚀 [general-ai-development-workflow](./general-ai-development-workflow/) | `1.0.0` | Cursor | 基于 SDD 文档的 AI 需求开发工作流（通用版）：PRD → 需求分析 → 技术方案 → 人工校验 → 执行开发 → 结果验证 |
-| ⚡ [autodoc-workflow](./autodoc-workflow/) | `1.1.0` | Cursor / Claude Code | 通用代码文档生成工作流：知识库生成 → 信息收集 → 代码探索 → 文档生成 → 证据验证 → 纠偏 → 提纯 |
+| 📄 [sdd-documentation-workflow](./sdd-documentation-workflow/) | `1.0.31` | Cursor | SDD 文档半自动化梳理：业务流程 → 代码探索 → 文档生成 → 证据验证 → 人工纠偏 → 文档提纯 |
+| 🚀 [general-ai-development-workflow](./general-ai-development-workflow/) | `1.0.1` | Cursor | 基于 SDD 文档的 AI 需求开发工作流（通用版）：PRD → 需求分析 → 技术方案 → 人工校验 → 执行开发 → 结果验证 |
+| ⚡ [autodoc-workflow](./autodoc-workflow/) | `1.1.1` | Cursor / Claude Code | 通用代码文档生成工作流：知识库生成 → 信息收集 → 代码探索 → 文档生成 → 证据验证 → 纠偏 → 提纯 |
 
 ---
 

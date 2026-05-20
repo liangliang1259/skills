@@ -1,7 +1,7 @@
 # general-ai-development-workflow
 
 [![Cursor Skill](https://img.shields.io/badge/Cursor-Skill-blue?logo=cursor&logoColor=white)](https://cursor.sh)
-[![Version](https://img.shields.io/badge/version-1.0.0-brightgreen)](./skill.yaml)
+[![Version](https://img.shields.io/badge/version-1.0.1-brightgreen)](./skill.yaml)
 [![Stages](https://img.shields.io/badge/workflow-6--stage-orange)](./prompts/)
 
 基于 SDD 文档驱动的 AI 需求开发工作流（通用版）。不绑定特定公司或技术栈，支持通用主流框架，并可通过 `references/company-frameworks/` 扩展公司内部框架说明。

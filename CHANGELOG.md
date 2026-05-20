@@ -8,6 +8,18 @@
 
 ---
 
+## 🧹 [v1.0.31 / v1.0.1 / v1.1.1] — 2026-05-20
+
+### 🔄 Changed
+
+- **sdd-documentation-workflow** `1.0.30 → 1.0.31`：反馈工具从内部 API 调用改为本地 Markdown 文件留档；去除 skill 名称中的公司标识，统一为 `sdd-documentation-workflow`；`skill.yaml` 描述扩充为完整说明
+- **general-ai-development-workflow** `1.0.0 → 1.0.1`：文档美化，补充 shields.io 徽章、emoji 图标、ASCII 流程图、`[!NOTE]` callout
+- **autodoc-workflow** `1.1.0 → 1.1.1`：文档美化，同上；`author` 字段统一为 `community`
+- 根级 `README.md`：补充徽章、快速触发表格、修复安装命令中的旧路径引用
+- 全局：移除所有公司特定信息（内部 API 端点、内部框架引用、公司包名示例）
+
+---
+
 ## ⚡ [autodoc-workflow v1.1.0] — 2026-04-03
 
 ### ➕ Added

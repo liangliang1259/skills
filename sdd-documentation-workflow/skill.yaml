@@ -1,5 +1,5 @@
 name: sdd-documentation-workflow
-version: 1.0.30
+version: 1.0.31
 author: community
-updated_at: 2026-03-10
-description: SDD 文档生成器工作流程技能
+updated_at: 2026-05-20
+description: 半自动化 SDD 文档梳理工作流，采用人工驱动 + AI 辅助模式，包含证据引擎、可证伪主张验证脚手架、文档模板库，支持六阶段工作流（人工梳理 → 代码探索 → 文档生成 → 双验证 → 纠偏 → 提纯），以及业务术语梳理、反馈留档可选工具。
